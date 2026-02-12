@@ -2,7 +2,7 @@ from chess_logic import ChessLogic
 from engine import ChessEngine
 from robot import RobotController
 
-STOCKFISH_PATH = "C:\\Users\\dron.vyas\\Documents\\stockfish\\stockfish-windows-x86-64-avx2.exe"
+STOCKFISH_PATH = "C:\\stockfish\\stockfish-windows-x86-64-avx2.exe"
 
 def main():
     game = ChessLogic()
